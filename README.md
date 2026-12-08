@@ -14,6 +14,7 @@
 
   <p>
     <a href="https://github.com/pigeon-studios-uk/pigeon-enhanced-check/releases/latest"><strong>Download</strong></a> ·
+    <a href="https://pigeonstudios.co.uk/free/pigeon-enhanced-check/">Website</a> ·
     <a href="#installation">Install</a> ·
     <a href="#what-it-checks">What it checks</a> ·
     <a href="CHANGELOG.md">Changelog</a> ·
